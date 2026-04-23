@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aajay Computer</title>
+
+<style>
+body {font-family: Arial; margin:0;}
+header {background:#0077cc; color:white; padding:20px; text-align:center;}
+nav {background:#333; text-align:center; padding:10px;}
+nav a {color:white; margin:10px; text-decoration:none;}
+.hero {background:#555; color:white; padding:80px 20px; text-align:center;}
+section {padding:20px;}
+
+.services {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.box {
+border:1px solid #ccc;
+padding:15px;
+border-radius:10px;
+text-align:center;
+}
+
+.gallery {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:10px;
+}
+
+.gallery img {
+width:100%;
+border-radius:10px;
+}
+
+.contact {background:#f4f4f4;}
+
+footer {
+background:#0077cc;
+color:white;
+text-align:center;
+padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Aajay Computer</h1>
+<p>CSC | MP Online | All Digital Services</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>All Online & Tehseel Work Available</h2>
+<p>Aadhaar | PAN | Print | Photo | Bill Payment</p>
+</div>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="box">Aadhaar Card</div>
+<div class="box">PAN Card</div>
+<div class="box">Tehseel Work</div>
+<div class="box">Stamp & Affidavit</div>
+<div class="box">Online Forms</div>
+<div class="box">Typing & Print</div>
+<div class="box">Photo Copy</div>
+<div class="box">Bill Payment</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Our Shop Photos</h2>
+<div class="gallery">
+<img src="shop1.jpg">
+<img src="shop2.jpg">
+<img src="shop3.jpg">
+<img src="shop4.jpg">
+<img src="shop5.jpg">
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+
+<p><b>📍 Location:</b> Tehsil ke samne, Badamalehra, Chhatarpur (MP)</p>
+<p><b>📞 Mobile:</b> 7999887209</p>
+
+<iframe 
+src="https://www.google.com/maps?q=Badamalehra+Chhatarpur+MP&output=embed" 
+width="100%" height="250" style="border:0;">
+</iframe>
+
+<br><br>
+
+<h3>Send Enquiry</h3>
+<form>
+<input type="text" placeholder="Your Name" required><br><br>
+<input type="tel" placeholder="Mobile Number" required><br><br>
+<textarea placeholder="Your Work"></textarea><br><br>
+<button type="submit">Send</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Aajay Computer</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/917999887209" target="_blank" 
+style="position:fixed;bottom:20px;right:20px;background:#25D366;color:white;
+padding:15px;border-radius:50%;text-decoration:none;font-size:20px;">
+💬
+</a>
+
+</body>
+</html>
